@@ -5,11 +5,11 @@ path: /coach/{coach_id}/teamseasons/{teamSeasonId}/sessions/{session_id}/assessm
 
 payload: {
     "AssessmentResponse": "15",
-    "StudentId":"0031T00003d3RIDQA2",
+    "StudentId":"12345",
     "AssessmentType":"PACER"
 }
 
 
 successful response: {
-    "AssessmentId": "a0k53000000Hf3JAAS"
+    "AssessmentId": "12345"
 }
